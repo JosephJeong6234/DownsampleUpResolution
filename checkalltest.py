@@ -3,7 +3,6 @@ import torch
 from torch.utils.data import DataLoader
 import numpy as np
 
-# Import dependencies directly from your main file
 from bettermodel import ModularSRNet, PCASRDataset
 
 def calculate_psnr(img1, img2):
@@ -19,7 +18,7 @@ def load_checkpoint(model, path, device):
         
     checkpoint = torch.load(path, map_location=device, weights_only=False)
     
-    # Handle both direct state_dict saves and dictionary saves
+    #handle both direct state_dict saves and dictionary saves
     if 'state_dict' in checkpoint:
         state_dict = checkpoint['state_dict']
     else:
@@ -39,7 +38,7 @@ def evaluate_test_set():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"Running Test Set Evaluation on {device}...")
 
-    # 1. Initialize Test DataLoaders per PCA level
+    #test loader per pca level
     test_loaders = {}
     for pca in ALL_PCA_LEVELS:
         try:
@@ -53,35 +52,32 @@ def evaluate_test_set():
         print("ERROR: No test datasets loaded. Please check your data directories.")
         return
 
-    # 2. Define the Model Configurations to Test
-    # IMPORTANT: Verify these checkpoint paths match exactly where your models are saved.
-    base_dir = r"C:/Users/jumpj/Documents/summer2026/"
+    #define model configs to test
+    base_dir = "[REPLACE WITH OWN BASE DIRECTORY]"
     configs = [
         {
             "name": "Flat ResNet (DS 0)", 
             "down_steps": 0, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_0", "model_best.pth")
-            #"checkpoint_path": os.path.join(base_dir, "checkpoints", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperated")
         },
         {
             "name": "Encoder-Decoder (DS 1)", 
             "down_steps": 1, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_1", "model_best.pth")
-            #"checkpoint_path": os.path.join(base_dir, "encoderdecoder", "model_best.pth") 
+            "checkpoint_path": os.path.join("insert folders here comma seperated")
         },
         {
             "name": "Heavy Downsample (DS 2)", 
             "down_steps": 2, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_2", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperated")
         },
         {
             "name": "Extreme Downsample (DS 3)", 
             "down_steps": 3, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_3", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperated")
         }
     ]
 
-    # 3. Output Formatting Setup
+    #output formatting
     output_filepath = os.path.join(OUTPUT_DIR, "new_test_set_results.txt")
     header = "\n" + "="*80 + "\n"
     header += f"{'Model Configuration':<25} | " + " | ".join([f"PCA {p:<2}" for p in ALL_PCA_LEVELS]) + " | Overall Avg\n"
@@ -99,23 +95,21 @@ def evaluate_test_set():
         for pca, loader in test_loaders.items():
             pca_psnr = 0.0
             for lr_imgs, hr_imgs in loader:
-                # 1. Detach from GPU and convert to NumPy
                 lr_np = lr_imgs.detach().cpu().numpy()
                 hr_np = hr_imgs.detach().cpu().numpy()
                 
                 batch_size = lr_np.shape[0]
                 batch_psnr = 0.0
                 
-                # 2. Iterate through the batch one image at a time
-                for i in range(batch_size):
-                    # Transpose from (C, H, W) to (H, W, C) and scale to [0, 255]
+                for i in range(batch_size): #for each image in batch
+                    #transpose (C, H, W) to (H, W, C) and scale to [0, 255]
                     lr_single = (np.transpose(lr_np[i], (1, 2, 0)) * 255.0).clip(0, 255)
                     hr_single = (np.transpose(hr_np[i], (1, 2, 0)) * 255.0).clip(0, 255)
                     
-                    # Baseline is just the PSNR between the degraded image and ground truth
+                    #baseline is just the PSNR between the degraded image and ground truth
                     batch_psnr += calculate_psnr(lr_single, hr_single)
                 
-                # Accumulate the average PSNR of this batch
+                #avg psnr per batch accumulation
                 pca_psnr += (batch_psnr / batch_size)
             
             avg_pca_psnr = pca_psnr / len(loader)
@@ -134,7 +128,7 @@ def evaluate_test_set():
     with open(output_filepath, "a") as f:
         f.write(baseline_row)
 
-    # 4. Evaluation Loop
+    #eval loop for all configs
     for cfg in configs:
         model = ModularSRNet(ch=128, num_blocks=16, downsample_steps=cfg['down_steps']).to(device)
         
@@ -155,23 +149,18 @@ def evaluate_test_set():
                     with torch.amp.autocast('cuda'):
                         preds = model(lr_imgs)
 
-                    # 1. Detach from GPU and convert to NumPy
                     preds_np = preds.detach().cpu().numpy()
                     hr_np = hr_imgs.detach().cpu().numpy()
                     
                     batch_size = preds_np.shape[0]
                     batch_psnr = 0.0
                     
-                    # 2. Iterate through the batch one image at a time
                     for i in range(batch_size):
-                        # Transpose from (C, H, W) to (H, W, C) and scale to [0, 255]
                         pred_single = (np.transpose(preds_np[i], (1, 2, 0)) * 255.0).clip(0, 255)
                         hr_single = (np.transpose(hr_np[i], (1, 2, 0)) * 255.0).clip(0, 255)
                         
-                        # Calculate PSNR for the network prediction
                         batch_psnr += calculate_psnr(pred_single, hr_single)
                     
-                    # Accumulate the average PSNR of this batch
                     pca_psnr += (batch_psnr / batch_size)
                 
                 avg_pca_psnr = pca_psnr / len(loader)
@@ -182,7 +171,6 @@ def evaluate_test_set():
 
         overall_avg = overall_psnr_sum / total_batches if total_batches > 0 else 0.0
         
-        # Format and save row
         row = f"{cfg['name']:<25} | "
         row += " | ".join([f"{results[p]:.2f} dB" if p in results else "N/A" for p in ALL_PCA_LEVELS])
         row += f" | {overall_avg:.2f} dB\n"
@@ -191,7 +179,7 @@ def evaluate_test_set():
         with open(output_filepath, "a") as f:
             f.write(row)
             
-        # Free VRAM
+        #for vram
         del model
         torch.cuda.empty_cache()
 
