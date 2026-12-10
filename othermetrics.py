@@ -27,14 +27,13 @@ def load_checkpoint(model, path, device):
     model.eval()
     return True
 
-# ==================== METRICS ====================
-def calculate_psnr(img1, img2):
+def calculate_psnr(img1, img2): #want higher
     mse = np.mean((img1.astype(float) - img2.astype(float)) ** 2)
     if mse == 0:
         return 100
     return 20 * np.log10(255.0 / np.sqrt(mse))
 
-def calculate_ssim(img1, img2):
+def calculate_ssim(img1, img2): #want higher
     C1 = (0.01 * 255) ** 2
     C2 = (0.03 * 255) ** 2
 
@@ -60,7 +59,6 @@ def calculate_ssim(img1, img2):
 def calculate_lpips(img1, img2, lpips_model, device):
     """Calculate LPIPS (lower is better)"""
     with torch.no_grad():
-        # Convert numpy arrays to tensors [0, 1]
         img1_tensor = torch.from_numpy(img1).float().permute(2, 0, 1).unsqueeze(0) / 255.0
         img2_tensor = torch.from_numpy(img2).float().permute(2, 0, 1).unsqueeze(0) / 255.0
 
@@ -77,7 +75,6 @@ def calculate_lpips(img1, img2, lpips_model, device):
 def calculate_dists(img1, img2, dists_model, device):
     """Calculate DISTS (lower is better)"""
     with torch.no_grad():
-        # Convert numpy arrays to tensors [0, 1]
         img1_tensor = torch.from_numpy(img1).float().permute(2, 0, 1).unsqueeze(0) / 255.0
         img2_tensor = torch.from_numpy(img2).float().permute(2, 0, 1).unsqueeze(0) / 255.0
 
@@ -128,24 +125,22 @@ def calc_diff_metrics():
         {
             "name": "Flat ResNet (DS 0)", 
             "down_steps": 0, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_0", "model_best.pth")
-            #"checkpoint_path": os.path.join(base_dir, "checkpoints", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperate"))
         },
         {
             "name": "Encoder-Decoder (DS 1)", 
             "down_steps": 1, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_1", "model_best.pth")
-            #"checkpoint_path": os.path.join(base_dir, "encoderdecoder", "model_best.pth") 
+            "checkpoint_path": os.path.join("insert folders here comma seperate")
         },
         {
             "name": "Heavy Downsample (DS 2)", 
             "down_steps": 2, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_2", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperate")
         },
         {
             "name": "Extreme Downsample (DS 3)", 
             "down_steps": 3, 
-            "checkpoint_path": os.path.join(base_dir, "setupcheck", "downsample_tests", "downsample_3", "model_best.pth")
+            "checkpoint_path": os.path.join("insert folders here comma seperate")
         }
     ]
 
