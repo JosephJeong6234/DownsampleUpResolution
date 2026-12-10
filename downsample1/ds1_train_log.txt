@@ -1,0 +1,126 @@
+Starting Downsample x1
+Channels: 128, Blocks: 16, Downsamples: 1
+----------------------------------------
+Epoch 001/100 | Val PSNR: 24.42 dB
+Epoch 002/100 | Val PSNR: 24.50 dB
+Epoch 003/100 | Val PSNR: 24.64 dB
+Epoch 004/100 | Val PSNR: 24.47 dB
+Epoch 005/100 | Val PSNR: 24.61 dB
+    --> PCA Breakdown: PCA 15: 21.70 dB | PCA 20: 22.85 dB | PCA 30: 24.72 dB | PCA 40: 26.25 dB | PCA 50: 27.53 dB
+Epoch 006/100 | Val PSNR: 24.63 dB
+Epoch 007/100 | Val PSNR: 24.67 dB
+Epoch 008/100 | Val PSNR: 24.64 dB
+Epoch 009/100 | Val PSNR: 24.65 dB
+Epoch 010/100 | Val PSNR: 24.80 dB
+    --> PCA Breakdown: PCA 15: 21.85 dB | PCA 20: 23.04 dB | PCA 30: 24.94 dB | PCA 40: 26.46 dB | PCA 50: 27.72 dB
+Epoch 011/100 | Val PSNR: 24.74 dB
+Epoch 012/100 | Val PSNR: 24.71 dB
+Epoch 013/100 | Val PSNR: 24.72 dB
+Epoch 014/100 | Val PSNR: 24.79 dB
+Epoch 015/100 | Val PSNR: 24.77 dB
+    --> PCA Breakdown: PCA 15: 21.83 dB | PCA 20: 23.00 dB | PCA 30: 24.89 dB | PCA 40: 26.42 dB | PCA 50: 27.71 dB
+Epoch 016/100 | Val PSNR: 24.89 dB
+Epoch 017/100 | Val PSNR: 24.81 dB
+Epoch 018/100 | Val PSNR: 24.83 dB
+Epoch 019/100 | Val PSNR: 24.83 dB
+Epoch 020/100 | Val PSNR: 24.81 dB
+    --> PCA Breakdown: PCA 15: 21.86 dB | PCA 20: 23.04 dB | PCA 30: 24.92 dB | PCA 40: 26.46 dB | PCA 50: 27.75 dB
+Epoch 021/100 | Val PSNR: 24.86 dB
+Epoch 022/100 | Val PSNR: 24.89 dB
+Epoch 023/100 | Val PSNR: 24.94 dB
+Epoch 024/100 | Val PSNR: 24.81 dB
+Epoch 025/100 | Val PSNR: 24.95 dB
+    --> PCA Breakdown: PCA 15: 21.96 dB | PCA 20: 23.17 dB | PCA 30: 25.09 dB | PCA 40: 26.62 dB | PCA 50: 27.90 dB
+Epoch 026/100 | Val PSNR: 24.93 dB
+Epoch 027/100 | Val PSNR: 24.85 dB
+Epoch 028/100 | Val PSNR: 24.86 dB
+Epoch 029/100 | Val PSNR: 24.92 dB
+Epoch 030/100 | Val PSNR: 24.97 dB
+    --> PCA Breakdown: PCA 15: 21.99 dB | PCA 20: 23.19 dB | PCA 30: 25.11 dB | PCA 40: 26.64 dB | PCA 50: 27.93 dB
+Epoch 031/100 | Val PSNR: 24.94 dB
+Epoch 032/100 | Val PSNR: 24.88 dB
+Epoch 033/100 | Val PSNR: 24.93 dB
+Epoch 034/100 | Val PSNR: 24.95 dB
+Epoch 035/100 | Val PSNR: 24.97 dB
+    --> PCA Breakdown: PCA 15: 21.98 dB | PCA 20: 23.18 dB | PCA 30: 25.11 dB | PCA 40: 26.65 dB | PCA 50: 27.95 dB
+Epoch 036/100 | Val PSNR: 24.96 dB
+Epoch 037/100 | Val PSNR: 24.86 dB
+Epoch 038/100 | Val PSNR: 24.97 dB
+Epoch 039/100 | Val PSNR: 24.94 dB
+Epoch 040/100 | Val PSNR: 24.99 dB
+    --> PCA Breakdown: PCA 15: 21.99 dB | PCA 20: 23.20 dB | PCA 30: 25.13 dB | PCA 40: 26.66 dB | PCA 50: 27.95 dB
+Epoch 041/100 | Val PSNR: 24.91 dB
+Epoch 042/100 | Val PSNR: 24.86 dB
+Epoch 043/100 | Val PSNR: 25.01 dB
+Epoch 044/100 | Val PSNR: 24.91 dB
+Epoch 045/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.04 dB | PCA 20: 23.25 dB | PCA 30: 25.17 dB | PCA 40: 26.70 dB | PCA 50: 27.99 dB
+Epoch 046/100 | Val PSNR: 25.00 dB
+Epoch 047/100 | Val PSNR: 25.00 dB
+Epoch 048/100 | Val PSNR: 25.04 dB
+Epoch 049/100 | Val PSNR: 24.98 dB
+Epoch 050/100 | Val PSNR: 24.99 dB
+    --> PCA Breakdown: PCA 15: 22.00 dB | PCA 20: 23.20 dB | PCA 30: 25.13 dB | PCA 40: 26.66 dB | PCA 50: 27.97 dB
+Epoch 051/100 | Val PSNR: 25.03 dB
+Epoch 052/100 | Val PSNR: 25.03 dB
+Epoch 053/100 | Val PSNR: 25.00 dB
+Epoch 054/100 | Val PSNR: 24.96 dB
+Epoch 055/100 | Val PSNR: 24.97 dB
+    --> PCA Breakdown: PCA 15: 21.94 dB | PCA 20: 23.16 dB | PCA 30: 25.11 dB | PCA 40: 26.66 dB | PCA 50: 27.97 dB
+Epoch 056/100 | Val PSNR: 25.05 dB
+Epoch 057/100 | Val PSNR: 25.06 dB
+Epoch 058/100 | Val PSNR: 24.98 dB
+Epoch 059/100 | Val PSNR: 25.04 dB
+Epoch 060/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.02 dB | PCA 20: 23.24 dB | PCA 30: 25.18 dB | PCA 40: 26.71 dB | PCA 50: 28.01 dB
+Epoch 061/100 | Val PSNR: 24.98 dB
+Epoch 062/100 | Val PSNR: 25.02 dB
+Epoch 063/100 | Val PSNR: 25.03 dB
+Epoch 064/100 | Val PSNR: 24.99 dB
+Epoch 065/100 | Val PSNR: 25.05 dB
+    --> PCA Breakdown: PCA 15: 22.05 dB | PCA 20: 23.26 dB | PCA 30: 25.19 dB | PCA 40: 26.72 dB | PCA 50: 28.02 dB
+Epoch 066/100 | Val PSNR: 25.07 dB
+Epoch 067/100 | Val PSNR: 25.03 dB
+Epoch 068/100 | Val PSNR: 25.02 dB
+Epoch 069/100 | Val PSNR: 25.03 dB
+Epoch 070/100 | Val PSNR: 25.08 dB
+    --> PCA Breakdown: PCA 15: 22.09 dB | PCA 20: 23.30 dB | PCA 30: 25.22 dB | PCA 40: 26.74 dB | PCA 50: 28.03 dB
+Epoch 071/100 | Val PSNR: 25.03 dB
+Epoch 072/100 | Val PSNR: 25.07 dB
+Epoch 073/100 | Val PSNR: 25.10 dB
+Epoch 074/100 | Val PSNR: 25.04 dB
+Epoch 075/100 | Val PSNR: 24.99 dB
+    --> PCA Breakdown: PCA 15: 22.00 dB | PCA 20: 23.21 dB | PCA 30: 25.13 dB | PCA 40: 26.66 dB | PCA 50: 27.94 dB
+Epoch 076/100 | Val PSNR: 24.97 dB
+Epoch 077/100 | Val PSNR: 25.05 dB
+Epoch 078/100 | Val PSNR: 25.04 dB
+Epoch 079/100 | Val PSNR: 25.03 dB
+Epoch 080/100 | Val PSNR: 25.04 dB
+    --> PCA Breakdown: PCA 15: 22.06 dB | PCA 20: 23.26 dB | PCA 30: 25.19 dB | PCA 40: 26.71 dB | PCA 50: 27.99 dB
+Epoch 081/100 | Val PSNR: 25.00 dB
+Epoch 082/100 | Val PSNR: 25.04 dB
+Epoch 083/100 | Val PSNR: 25.00 dB
+Epoch 084/100 | Val PSNR: 25.03 dB
+Epoch 085/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.03 dB | PCA 20: 23.24 dB | PCA 30: 25.18 dB | PCA 40: 26.71 dB | PCA 50: 28.00 dB
+Epoch 086/100 | Val PSNR: 25.03 dB
+Epoch 087/100 | Val PSNR: 25.04 dB
+Epoch 088/100 | Val PSNR: 25.04 dB
+Epoch 089/100 | Val PSNR: 25.05 dB
+Epoch 090/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.02 dB | PCA 20: 23.23 dB | PCA 30: 25.17 dB | PCA 40: 26.70 dB | PCA 50: 28.00 dB
+Epoch 091/100 | Val PSNR: 25.03 dB
+Epoch 092/100 | Val PSNR: 25.04 dB
+Epoch 093/100 | Val PSNR: 25.03 dB
+Epoch 094/100 | Val PSNR: 25.03 dB
+Epoch 095/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.03 dB | PCA 20: 23.24 dB | PCA 30: 25.18 dB | PCA 40: 26.71 dB | PCA 50: 28.00 dB
+Epoch 096/100 | Val PSNR: 25.03 dB
+Epoch 097/100 | Val PSNR: 25.04 dB
+Epoch 098/100 | Val PSNR: 25.03 dB
+Epoch 099/100 | Val PSNR: 25.02 dB
+Epoch 100/100 | Val PSNR: 25.03 dB
+    --> PCA Breakdown: PCA 15: 22.03 dB | PCA 20: 23.25 dB | PCA 30: 25.18 dB | PCA 40: 26.71 dB | PCA 50: 28.00 dB
+----------------------------------------
+
+[Downsample x1] Complete. Best PSNR: 25.10 dB | Total Time: 228.6 min
