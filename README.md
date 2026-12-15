@@ -27,7 +27,6 @@ Evaluated on 550 test images ($256\times256$ crops from DIV2K, Flickr2K, and LSD
 * `bettermodel.py` — `ModularSRNet` architecture, `PCASRDataset` data loader, and loss definitions.
 * `othermetrics.py` — Full evaluation pipeline computing PSNR, SSIM, LPIPS, and DISTS across all PCA levels.
 * `checkalltest.py` — Lightweight PSNR-only evaluation script.
-* `generate_sample_imgs.py` — Inference utility for generating side-by-side visual reconstructions.
 * `encoderdecoder/model_best.pth` — Saved weights for the best-performing `DS 1` model.
 
 ## Quick Start
