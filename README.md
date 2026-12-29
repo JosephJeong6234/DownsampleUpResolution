@@ -1,4 +1,7 @@
-# PCA Super-Resolution Image Reconstruction
+# PCA Super-Resolution Image Reconstruction (CNN-Based Restoration of PCA-Compressed Images)
+
+Companion code for the AAIML2027 paper: CNN-Based Restoration of PCA-Compressed Images
+
 
 A lightweight (~5M parameter) PyTorch CNN autoencoder built to restore high-frequency texture and structural detail from Principal Component Analysis (PCA) compressed images. Designed for low-latency inference on resource-constrained hardware such as mobile AR/VR devices, embedded systems, and remote sensing pipelines.
 
