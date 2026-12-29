@@ -30,8 +30,8 @@ def load_checkpoint(model, path, device):
     return True
 
 def evaluate_test_set():
-    ROOT_DATA_DIR = r"C:\Users\jumpj\Documents\summer2026"
-    OUTPUT_DIR = r"C:\Users\jumpj\Documents\summer2026\setupcheck"
+    ROOT_DATA_DIR = "insert root here"
+    OUTPUT_DIR = "insert output path here"
     BATCH_SIZE = 16
     ALL_PCA_LEVELS = [15, 20, 30, 40, 50]
     
