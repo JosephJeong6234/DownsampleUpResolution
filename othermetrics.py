@@ -86,8 +86,8 @@ def calculate_dists(img1, img2, dists_model, device):
         return dists_value.mean().item()
 
 def calc_diff_metrics():
-    ROOT_DATA_DIR = r"C:\Users\jumpj\Documents\summer2026"
-    OUTPUT_DIR = r"C:\Users\jumpj\Documents\summer2026\setupcheck"
+    ROOT_DATA_DIR = "insert root"
+    OUTPUT_DIR = "insert output"
     BATCH_SIZE = 16
     ALL_PCA_LEVELS = [15, 20, 30, 40, 50]
     
