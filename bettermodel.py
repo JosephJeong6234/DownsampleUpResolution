@@ -240,8 +240,8 @@ class FFTLoss(nn.Module):
         return nn.functional.l1_loss(pred_amp, target_amp)
 
 def train_model():
-    ROOT_DATA_DIR = "/Users/jumpj/Documents/summer2026"
-    CHECKPOINT_DIR = "/Users/jumpj/Documents/summer2026/checkpoints_redo"
+    ROOT_DATA_DIR = "insert root here"
+    CHECKPOINT_DIR = "insert checkpoint here but probably in root"
     EPOCHS = 100
     BATCH_SIZE = 16 
     NUM_WORKERS = 0 #as on windows now now linux
