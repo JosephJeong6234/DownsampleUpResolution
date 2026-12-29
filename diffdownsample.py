@@ -105,8 +105,8 @@ def train_downsample_config(config_name, ch, num_blocks, downsample_steps, train
     return best_psnr, total_time
 
 def main():
-    ROOT_DATA_DIR = r"C:\Users\jumpj\Documents\summer2026"
-    OUTPUT_DIR = r"C:\Users\jumpj\Documents\summer2026\setupcheck\downsample_tests"
+    ROOT_DATA_DIR = "insert root"
+    OUTPUT_DIR = "insert output"
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     
     os.makedirs(OUTPUT_DIR, exist_ok=True)
